@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(textutil -convert txt:*)",
+      "Bash(python3:*)",
+      "Bash(python -m markitdown:*)",
+      "Bash(source:*)",
+      "Bash(markitdown:*)",
+      "Bash(tree:*)",
+      "Bash(pip install:*)",
+      "Bash(pip uninstall:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

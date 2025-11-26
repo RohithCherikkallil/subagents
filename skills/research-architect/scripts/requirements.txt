@@ -1,0 +1,30 @@
+# Research Architect Parser Dependencies
+# Python 3.8+ required
+
+# Core Document Intelligence Library
+docling>=2.0.0
+
+# Docling dependencies (automatically installed with docling, listed for reference)
+# - Document format support
+# - PDF parsing and layout analysis
+# - Table structure recovery
+# - Formula extraction and LaTeX conversion
+# - OCR capabilities (optional, for scanned documents)
+
+# Optional: For enhanced performance
+# torch>=2.0.0  # Uncomment if GPU acceleration is needed for OCR
+# torchvision>=0.15.0  # Uncomment for vision model components
+
+# Optional: For advanced PDF handling
+# pypdf>=3.0.0  # Fallback for simple PDF text extraction
+# pdfplumber>=0.10.0  # Alternative table extraction (if Docling struggles)
+
+# Utility libraries (typically already installed)
+# pathlib  # Standard library in Python 3.4+
+# argparse  # Standard library
+# logging  # Standard library
+
+# Development dependencies (optional, for testing)
+# pytest>=7.0.0
+# black>=23.0.0  # Code formatting
+# flake8>=6.0.0  # Linting
